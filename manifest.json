@@ -1,6 +1,6 @@
 {
   "format_version": 0,
-  "name": "Youtube Custom Live Chat CSS",
+  "name": "Youtube Chat Custom CSS",
   "files": [
     "style.css",
     "script.js"
