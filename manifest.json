@@ -1,0 +1,18 @@
+{
+  "format_version": 0,
+  "name": "Youtube Custom Live Chat CSS",
+  "files": [
+    "style.css",
+    "script.js"
+  ],
+  "rules": [
+    {
+      "url": "^.*youtube\\.com\\/watch\\?v=.*$",
+      "inject": "script.js"
+    },
+    {
+      "url": "^.*youtube\\.com\\/live_chat\\?is_popout=1&v=.*$",
+      "inject": "style.css"
+    }
+  ]
+}
