@@ -1,6 +1,7 @@
 {
   "format_version": 0,
   "name": "Youtube Chat Custom CSS",
+  "version": "1.0.0",
   "files": ["style.css"],
   "rules": [
     {
