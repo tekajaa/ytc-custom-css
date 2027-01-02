@@ -1,14 +1,16 @@
 {
   "format_version": 0,
   "name": "Youtube Chat Custom CSS",
-  "files": [
-    "style.css",
-    "script.js"
-  ],
+  "files": ["style.css"],
   "rules": [
     {
       "url": "^.*youtube\\.com\\/watch\\?v=.*$",
-      "inject": "script.js"
+      "iframe": [
+        {
+          "selector": "#chatframe",
+          "inject": "style.css"
+        }
+      ]
     },
     {
       "url": "^.*youtube\\.com\\/live_chat\\?is_popout=1&v=.*$",
